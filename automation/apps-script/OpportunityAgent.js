@@ -1,3 +1,4 @@
+/* global V360, v360AlertFailure, v360ComputeMetrics, v360DateEs, v360EnsureSheet, v360LoadAll, v360Log, v360Props, v360ReadSpend, v360Retry, v360Round, v360Safe, v360Settings, v360Spreadsheet, v360WithFunnel -- definidas en LeadAgent.js (mismo proyecto de Apps Script) */
 /* =========================================================
    VÍNCULOS 360 — AGENTE DE OPORTUNIDADES (AI Opportunity Discovery)
 
